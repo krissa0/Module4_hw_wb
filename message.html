@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Форма повідомлення</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Залиште повідомлення</h1>
+    <form action="/message" method="post">
+        <label>
+            Ім’я:
+            <input type="text" name="username" required>
+        </label>
+        <label>
+            Повідомлення:
+            <textarea name="message" required></textarea>
+        </label>
+        <button type="submit">Надіслати</button>
+    </form>
+    <p><a href="/">На головну</a></p>
+</body>
+</html>
